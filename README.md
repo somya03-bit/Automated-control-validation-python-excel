@@ -436,35 +436,6 @@ Before production deployment, the following checks are recommended:
 
 ---
 
-## 🔐 Data Security
-
-This project may process confidential operational configuration data.
-
-For public GitHub repositories:
-
-- Do not upload actual transaction data.
-- Do not publish internal IP addresses or network paths.
-- Do not expose corporate mailbox identifiers.
-- Do not commit credentials.
-- Do not publish proprietary commission or tax configuration details without authorization.
-- Use synthetic datasets for demonstrations.
-
----
-
-## 🚀 Future Enhancements
-
-- Automated job scheduling.
-- Multi-country configuration validation.
-- Centralized configuration management.
-- Automated exception email notifications.
-- Enhanced error handling and logging.
-- Power BI dashboard integration.
-- Historical configuration trend analysis.
-- Automated data quality checks.
-- Unit testing and validation controls.
-
----
-
 ## 👩‍💻 Author
 
 **Somya Singhal**
